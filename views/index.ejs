@@ -19,6 +19,11 @@
       <a href="/listings/<%= listing.id %>"><h3><%= listing.title %></h3></a>
       <p><%= listing.location %> - Rs. <%= listing.price %></p>
       <hr>
+      <form method="POST" action="/listings/<%= listing.id %>/delete">
+  <button>Delete</button>
+  
+</form>
+<a href="/listings/<%= listing.id %>/edit">Edit</a>
     </div>
   <% } %>
   <h2>Add New Listing</h2>

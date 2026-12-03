@@ -16,7 +16,7 @@
 
   <% for(let listing of listings) { %>
     <div>
-      <h3><%= listing.title %></h3>
+      <a href="/listings/<%= listing.id %>"><h3><%= listing.title %></h3></a>
       <p><%= listing.location %> - Rs. <%= listing.price %></p>
       <hr>
     </div>
